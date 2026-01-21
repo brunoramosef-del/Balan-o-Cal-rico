@@ -1,0 +1,5 @@
+{
+  "name": "Balanço Calórico",
+  "description": "A health-focused dashboard to track the difference between calories burned and consumed, featuring AI-powered motivational insights and interactive charts.",
+  "requestFramePermissions": []
+}
